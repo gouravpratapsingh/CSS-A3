@@ -1,0 +1,24 @@
+.offer{
+  width: 450px;
+  background-color: green;
+  display: flex;
+  align-items: center;
+  border: 10px solid red;
+  box-shadow: 10px 10px 5px 3px rebeccapurple;
+  border-radius: 10px;
+  position: fixed;
+  top: 550px;
+  left: 35%;
+}
+.offer-text{
+  padding: 0px 0px 0px 20px;
+  width: 60%;
+  color: black;
+  font-weight: bolder;
+}
+.discount{
+  padding: 0px 20px 0px 0px;
+  width: 30%;
+  font-weight: bolder;
+  padding: 10px;
+}
